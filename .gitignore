@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# build / output
+dist/
+.next/
+out/
+build/
+
+# env
+.env*
+*.pem
+
+# misc
+.DS_Store
+*.tsbuildinfo
+*.log
+.vercel
